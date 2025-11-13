@@ -44,7 +44,7 @@ async function checkAndResolve() {
         );
       }
     }
-  } catch (error) {
+  } catch {
     // Silently fail in background
   } finally {
     isRunning = false;
